@@ -253,6 +253,19 @@ details p{color:var(--muted);margin-top:12px}
 .btn-wa:hover{box-shadow:0 10px 24px -8px rgba(37,211,102,.55)}
 .btn-outline{background:transparent;border:1px solid var(--line);color:var(--text)}
 .btn-outline:hover{border-color:#6d5dfc;background:rgba(109,93,252,.08)}
+.hp{display:none!important}
+.btn-send{background:#5b4ce0;color:#fff;box-shadow:0 10px 24px -10px rgba(91,76,224,.7)}
+.btn-send:hover{background:#4f40d6}
+.btn-send[disabled]{opacity:.7;cursor:wait;transform:none}
+.btn-send .spin{width:16px;height:16px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:sp 0.8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.f-status{min-height:20px;text-align:center;font-size:14px;margin-top:12px;color:#ef4444}
+.c-form.done>*:not(.f-success){display:none}
+.f-success{text-align:center;padding:40px 10px}
+.f-success .ok-ic{width:72px;height:72px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:rgba(34,197,94,.14);color:#22c55e}
+.f-success .ok-ic svg{width:36px;height:36px}
+.f-success p{color:var(--muted);margin:10px auto 24px;max-width:380px}
+.f-success a{color:var(--text);font-weight:700;text-decoration:underline}
 .f-note{display:flex;align-items:center;gap:8px;justify-content:center;color:var(--muted);font-size:13px;margin-top:16px}
 [data-theme=light] .contact-card{box-shadow:0 30px 70px -30px rgba(30,41,90,.3)}
 [data-theme=light] .field input,[data-theme=light] .field textarea,[data-theme=light] .opt span{background:#f7f8fc;border-color:rgba(15,23,42,.12)}
@@ -610,6 +623,7 @@ body,nav,.stats-grid,.product,.app,.svc,details,.mini,.filters button{transition
         <div class="f-grid">
           <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" placeholder="e.g. Ramesh Kumar" required autocomplete="name" /></div>
           <div class="field"><label for="f-phone">Phone / WhatsApp</label><input id="f-phone" name="phone" type="tel" placeholder="+91 98xxx xxxxx" required autocomplete="tel" /></div>
+          <div class="field full"><label for="f-email">Email <span class="opt-l">(optional)</span></label><input id="f-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" /></div>
           <div class="field full"><label>I'm interested in</label>
             <div class="opts">
             <label class="opt"><input type="radio" name="interest" value="Custom mobile app development" checked><span>📱 Custom app</span></label>
@@ -621,11 +635,19 @@ body,nav,.stats-grid,.product,.app,.svc,details,.mini,.filters button{transition
           </div>
           <div class="field full"><label for="f-msg">Project details <span class="opt-l">(optional)</span></label><textarea id="f-msg" name="msg" rows="4" placeholder="Briefly describe your business or app idea"></textarea></div>
         </div>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
         <div class="f-actions">
-          <button class="btn btn-wa" type="submit" data-via="wa"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg> Send via WhatsApp</button>
-          <button class="btn btn-outline" type="submit" data-via="email"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></svg> Send via Email</button>
+          <button class="btn btn-send" type="submit" data-via="api" id="sendBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21 23 12 2 3v7l15 2-15 2z"/></svg> <span>Send Enquiry</span></button>
+          <button class="btn btn-wa" type="submit" data-via="wa"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg> Chat on WhatsApp</button>
         </div>
+        <p class="f-status" id="fStatus" role="status" aria-live="polite"></p>
         <p class="f-note"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 3 5v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V5l-9-4z"/></svg> Your details are only used to respond to your enquiry.</p>
+        <div class="f-success" id="fSuccess" hidden>
+          <div class="ok-ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></div>
+          <h3>Thank you! Enquiry received.</h3>
+          <p>We'll call or WhatsApp you within one business day. For anything urgent, call <a href="tel:+918300930050">+91-8300930050</a>.</p>
+          <button type="button" class="btn btn-outline" id="fAgain">Send another enquiry</button>
+        </div>
       </form>
     </div>
 
@@ -704,15 +726,30 @@ document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 document.querySelectorAll("[data-interest]").forEach(a=>a.addEventListener("click",()=>{const r=document.querySelector(`input[name=interest][value="${a.dataset.interest}"]`); if(r) r.checked=true;}));
 
 // lead form → email (no backend needed)
-document.getElementById("leadForm").addEventListener("submit", e=>{
+const LEADS_URL = "https://script.google.com/macros/s/AKfycbxTeN_R8ajtQiu5uCS2R2wZL1ja_gp8SO7QVNq3l6vT4URjWpOWblNyZ_cW8g8vul9Z/exec";
+const leadForm = document.getElementById("leadForm"), sendBtn = document.getElementById("sendBtn"), fStatus = document.getElementById("fStatus");
+leadForm.addEventListener("submit", async e=>{
   e.preventDefault();
-  const via = (e.submitter && e.submitter.dataset.via) || "wa";
-  const f = new FormData(e.target);
-  const subject = `Enquiry: ${f.get("interest")} — ${f.get("name")}`;
-  const body = `Name: ${f.get("name")}\nPhone/WhatsApp: ${f.get("phone")}\nInterested in: ${f.get("interest")}\n\n${f.get("msg")}`;
+  const via = (e.submitter && e.submitter.dataset.via) || "api";
+  const f = new FormData(leadForm);
+  const subject = `New enquiry: ${f.get("interest")} — ${f.get("name")}`;
+  const body = `Name: ${f.get("name")}\nPhone/WhatsApp: ${f.get("phone")}\nEmail: ${f.get("email")||"-"}\nInterested in: ${f.get("interest")}\n\n${f.get("msg")||""}`;
   if (via === "wa") { window.open(`https://wa.me/918300930050?text=${encodeURIComponent("Hi Axebelk!\n\n" + body)}`, "_blank"); return; }
-  location.href = `mailto:axebelk@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  fStatus.textContent = ""; sendBtn.disabled = true;
+  const label = sendBtn.innerHTML; sendBtn.innerHTML = '<span class="spin"></span> Sending…';
+  try {
+    const payload = Object.fromEntries(f.entries());
+    payload.page = location.href;
+    const res = await fetch(LEADS_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload), redirect: "follow" });
+    const data = await res.json();
+    if (!data.success) throw new Error(data.message || "Failed");
+    leadForm.classList.add("done"); document.getElementById("fSuccess").hidden = false;
+    leadForm.scrollIntoView({ behavior: "smooth", block: "center" });
+  } catch (err) {
+    fStatus.innerHTML = 'Couldn\'t send right now. Please <a href="https://wa.me/918300930050" target="_blank" rel="noopener" style="text-decoration:underline">WhatsApp us</a> or call +91-8300930050.';
+  } finally { sendBtn.disabled = false; sendBtn.innerHTML = label; }
 });
+document.getElementById("fAgain").onclick = () => { leadForm.reset(); leadForm.classList.remove("done"); document.getElementById("fSuccess").hidden = true; };
 
 // social share
 const url = encodeURIComponent(location.href.split("#")[0]);
