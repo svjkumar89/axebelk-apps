@@ -341,6 +341,18 @@ body,nav,.stats-grid,.product,.app,.svc,details,.mini,.filters button{transition
 [data-theme=light] #apps{background:linear-gradient(180deg,transparent,#eef0fa 20%,#eef0fa 80%,transparent)!important}
 [data-theme=light] .toast{background:#0f172a;color:#fff}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3167719023571898');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=3167719023571898&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 
@@ -675,7 +687,7 @@ body,nav,.stats-grid,.product,.app,.svc,details,.mini,.filters button{transition
     <div><h5>Popular apps</h5><a href="https://play.google.com/store/apps/details?id=com.milktracker" target="_blank" rel="noopener">Milk Tracker</a><a href="https://play.google.com/store/apps/details?id=com.axebelk.milkcalculator" target="_blank" rel="noopener">Milk Calculator</a><a href="https://play.google.com/store/apps/details?id=com.axebelk.chitfund" target="_blank" rel="noopener">Chit Fund Tracker</a></div>
     <div><h5>Company</h5><a href="https://axebelk.com" target="_blank" rel="noopener">axebelk.com</a><a href="#services">App development</a><a href="tel:+918300930050">📞 +91-8300930050</a><a href="https://wa.me/918300930050?text=Hi%20Axebelk%2C%20I%27m%20interested%20in%20your%20apps%20%2F%20app%20development%20services." target="_blank" rel="noopener">💬 WhatsApp</a><a href="mailto:axebelk@gmail.com">axebelk@gmail.com</a></div>
   </div>
-  <div class="wrap" style="margin-top:32px">© <span id="yr"></span> Axebelk Technologies. Google Play is a trademark of Google LLC.</div>
+  <div class="wrap" style="margin-top:32px">© <span id="yr"></span> Axebelk Technologies. Google Play is a trademark of Google LLC. This site uses cookies and the Meta Pixel to measure ad performance.</div>
 </footer>
 
 <div class="mbar">
@@ -726,6 +738,7 @@ document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 document.querySelectorAll("[data-interest]").forEach(a=>a.addEventListener("click",()=>{const r=document.querySelector(`input[name=interest][value="${a.dataset.interest}"]`); if(r) r.checked=true;}));
 
 // lead form → email (no backend needed)
+const track = (ev, data) => { try { window.fbq && fbq("track", ev, data || {}); } catch (_) {} };
 const LEADS_URL = "https://script.google.com/macros/s/AKfycbxTeN_R8ajtQiu5uCS2R2wZL1ja_gp8SO7QVNq3l6vT4URjWpOWblNyZ_cW8g8vul9Z/exec";
 const leadForm = document.getElementById("leadForm"), sendBtn = document.getElementById("sendBtn"), fStatus = document.getElementById("fStatus");
 leadForm.addEventListener("submit", async e=>{
@@ -743,6 +756,7 @@ leadForm.addEventListener("submit", async e=>{
     const res = await fetch(LEADS_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload), redirect: "follow" });
     const data = await res.json();
     if (!data.success) throw new Error(data.message || "Failed");
+    track("Lead", { content_name: payload.interest, content_category: "Website enquiry" });
     leadForm.classList.add("done"); document.getElementById("fSuccess").hidden = false;
     leadForm.scrollIntoView({ behavior: "smooth", block: "center" });
   } catch (err) {
@@ -750,6 +764,14 @@ leadForm.addEventListener("submit", async e=>{
   } finally { sendBtn.disabled = false; sendBtn.innerHTML = label; }
 });
 document.getElementById("fAgain").onclick = () => { leadForm.reset(); leadForm.classList.remove("done"); document.getElementById("fSuccess").hidden = true; };
+
+// Meta Pixel: count WhatsApp / call taps as Contact (no personal data sent)
+document.addEventListener("click", e => {
+  const a = e.target.closest('a[href^="https://wa.me/"], a[href^="tel:"]');
+  if (a) track("Contact", { content_name: a.href.startsWith("tel:") ? "Phone call" : "WhatsApp" });
+  const b = e.target.closest('button[data-via="wa"]');
+  if (b) track("Contact", { content_name: "WhatsApp (form)" });
+});
 
 // social share
 const url = encodeURIComponent(location.href.split("#")[0]);
