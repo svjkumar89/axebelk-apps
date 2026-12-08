@@ -1,0 +1,240 @@
+[
+ {
+  "id": "com.milktracker",
+  "slug": "milk-tracker",
+  "name": "Milk Tracker: Dudh Hisab Diary",
+  "short": "Daily milk delivery & payment diary for dairy customers and vendors.",
+  "cat": "Dairy & Farm",
+  "hot": "1K+ installs",
+  "playCategory": "PRODUCTIVITY",
+  "rating": 4.5714287757873535,
+  "ratingCount": 21,
+  "description": "Milk Tracker is a simple milk diary and doodh hisab app for families, milkmen and dairy farms. Replace your paper milk register or milk bill book with one easy app: record daily milk, get the monthly milk bill automatically, track payments and share reports on WhatsApp.\n\nMADE FOR\n• Families buying milk from a milkman (doodh wala)\n• Milkmen delivering milk door to door to many houses\n• Small dairy farms and milk collection centres\n\nBUYER OR SELLER — YOUR CHOICE\n• Buyer mode: track milk bought from one or more milkmen\n• Seller mode: manage daily milk sales for all your customers\n\nDAILY MILK RECORD\n• Add morning and evening milk entries in seconds\n• Separate cow milk and buffalo milk rates\n• Calendar and list view — edit or correct any past day\n\nMILK BILL & PAYMENTS (DOODH KHATA)\n• Monthly milk bill calculated automatically from quantity and rate\n• Record payments given or received\n• See pending balance for every buyer or seller — no manual hisab\n\nREPORTS TO SHARE\n• Monthly summary and customer-wise report\n• Export the milk bill as PDF and share it on WhatsApp\n\nREMINDERS & BACKUP\n• Morning and evening reminders so you never miss an entry\n• Works offline; back up to your phone or Google Drive and restore anytime\n\nWhether you call it a milk diary, dudh ka hisab or paal kanakku, Milk Tracker keeps your milk account book and payments clear in one place.\n\nDownload Milk Tracker — the easy milk diary and milk bill app.",
+  "shots": [
+   "milk-tracker-1.webp",
+   "milk-tracker-2.webp",
+   "milk-tracker-3.webp"
+  ]
+ },
+ {
+  "id": "com.axebelk.milkcalculator",
+  "slug": "milk-calculator-fat-snf",
+  "name": "Milk Calculator: Fat SNF Rate",
+  "short": "Instant milk price by Fat & SNF for collection centres and farmers.",
+  "cat": "Dairy & Farm",
+  "hot": "1K+ installs",
+  "playCategory": "BUSINESS",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Milk Calculator works out the price of milk from fat and SNF in seconds, for dairy farmers, milkmen and milk collection centres. No login, no internet needed, and your rates are remembered.\n\nFAT RATE CALCULATOR\n• Milk price by fat: quantity × fat % × rate per kg of fat\n• Enter litres or kg (1 litre = 1.03 kg, adjustable)\n• See total amount, rate per litre and rate per kg\n\nFAT + SNF RATE (TWO-AXIS PRICING)\n• Price by fat kg and SNF kg, as used by most dairy co-operatives\n• Type SNF, or enter the lactometer reading (CLR) and get SNF automatically\n• One tap to set the SNF rate at ⅔ of the fat rate\n• Shows fat kg, SNF kg and total solids (TS)\n\nCLR TO SNF CONVERTER\n• BIS / ISI lactometer formula: SNF = CLR/4 + 0.25 × Fat + 0.44\n• Also Zeal, Richmond and other formulas — pick the one your dairy uses\n• Lactometer temperature correction\n• SNF to CLR in reverse\n\nQUALITY CHECK\n• Compares fat and SNF with FSSAI minimums for cow, buffalo and mixed milk\n• Estimates possible added water from low SNF\n\nRATE CHART\n• Base rate per litre at standard fat/SNF (for example 3.5 / 8.5)\n• Plus or minus a fixed amount for every 0.1 fat and SNF\n\nWATER AND MILK MIXING\n• How much water brings fat down to your target\n• Pearson square: how much of a second milk to mix in\n\nFOR COLLECTION CENTRES\n• Add each farmer's milk to a running shift total: entries, litres and amount\n• Share any result on WhatsApp\n\nAPP LANGUAGES\nEnglish, हिन्दी, தமிழ்.\n\nKeep a daily milk diary and monthly bill too? Try our Milk Tracker app.\n\nDownload Milk Calculator — the simple milk fat, SNF and rate calculator.",
+  "shots": [
+   "milk-calculator-fat-snf-1.webp",
+   "milk-calculator-fat-snf-2.webp",
+   "milk-calculator-fat-snf-3.webp"
+  ]
+ },
+ {
+  "id": "com.axebelk.chitfund",
+  "slug": "chit-fund-calculator",
+  "name": "Chit Fund Calculator & Tracker",
+  "short": "Calculate dividends and track every chit, auction and payment.",
+  "cat": "Finance",
+  "hot": "",
+  "playCategory": "FINANCE",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Chit Fund Calculator & Tracker works out the numbers of your chit (chitty, kuri, seettu, chit fund) in seconds: this month's dividend, what each member pays, what the winner gets and the real interest of taking the chit in any month. Works offline, no login.\n\nAUCTION CALCULATOR\n• Enter chit value, members and foreman commission (5% by default)\n• Type the winning bid in ₹ or as % of the chit, or use the slider\n• See instantly: each member pays, winner gets, dividend per member, commission\n• Works for registered chits (commission from the bid) and private chits (commission from the winner's money)\n• Every line shows how it was calculated, so you can check your chit company's statement\n\nWHEN SHOULD I TAKE THE CHIT?\n• Set the expected first and last bids\n• A chart shows your gain or loss for each month you could take the chit\n• Loan cost in \"₹ per ₹100 a month\" for early months, the way moneylenders quote interest\n• Return on savings for later months, like a recurring deposit\n• Full month-by-month table: bid, winner gets, each pays, gain or loss\n\nMY CHITS TRACKER\n• Add every chit you are a member of: office chit, family chit, company chit\n• Enter each month's winning bid and mark the month you took it\n• See paid so far, dividends earned, amount left to pay and the next auction month\n• Estimated real interest of your chit once you have taken it\n\nSHARE ON WHATSAPP\n• Share the auction result or your chit summary with your group\n\n5 LANGUAGES\n• English, தமிழ், తెలుగు, മലയാളം, ಕನ್ನಡ\n\nUseful for chit members, chit organisers (foremen) and anyone comparing a chit with a bank loan, gold loan or RD.\n\nNote: Results are estimates based on the figures you enter. Your chit company's statement may differ. This app does not run chits, give loans or offer financial advice, and is not affiliated with any chit fund company.",
+  "shots": [
+   "chit-fund-calculator-1.webp",
+   "chit-fund-calculator-2.webp",
+   "chit-fund-calculator-3.webp"
+  ]
+ },
+ {
+  "id": "com.axebelk.goldcalculator",
+  "slug": "gold-rate-calculator-pavan",
+  "name": "Gold Rate Calculator: Pavan",
+  "short": "Gold price by pavan/gram with making charges, wastage & GST.",
+  "cat": "Finance",
+  "hot": "",
+  "playCategory": "TOOLS",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Gold Jewellery Price Calculator works out the real price of gold jewellery from today's gold rate, weight, wastage (VA), making charges and GST, so you can check the jeweller's bill line by line before you pay. Works offline, no login.\n\nJEWELLERY PRICE CALCULATOR\n• Enter today's gold rate per gram for 24K, 22K (916) or 18K\n• Weight in grams or pavan / sovereign (1 pavan = 8 g)\n• Wastage / value addition (VA) as % or in grams\n• Making charges per gram or as a flat amount\n• GST 3% on the subtotal (changeable if the rule changes)\n\nBILL CHECK\n• An itemised bill like the shop's slip: gold value, wastage, making charges, subtotal, GST and total\n• Every line shows how it was calculated (16 g × ₹11,200, 12% of gold value…)\n• Indian number format (₹2,08,270)\n\nOLD GOLD EXCHANGE\n• Giving old jewellery to the shop? Enter its weight, purity and deduction %\n• See the old gold value and the exact amount you need to pay\n\nCOMPARE 2 SHOPS\n• Enter each shop's wastage and making charges for the same jewellery\n• See which shop is cheaper and by how much\n\nSAVE AND SHARE\n• Save calculations on your phone and open them later\n• Share the bill on WhatsApp as text or as an image\n\nFULL TAMIL SUPPORT\n• Switch between English and தமிழ் anytime\n• Large text and big buttons, easy for everyone\n\nUseful when buying necklaces, chains, bangles, rings, earrings, gold coins and wedding jewellery, and when comparing exchange offers.\n\nNote: You type in the day's gold rate; the app does not fetch live rates. Results are estimates for reference — the jeweller's final bill may differ. Not affiliated with any jeweller or bank.",
+  "shots": [
+   "gold-rate-calculator-pavan-1.webp",
+   "gold-rate-calculator-pavan-2.webp",
+   "gold-rate-calculator-pavan-3.webp"
+  ]
+ },
+ {
+  "id": "com.axebelk.nilamalavu",
+  "slug": "land-area-converter-cent-acre",
+  "name": "Land Area Converter: Cent Acre",
+  "short": "Convert cent, acre, ground, sq.ft & hectare in one tap.",
+  "cat": "Dairy & Farm",
+  "hot": "",
+  "playCategory": "TOOLS",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Nilam Alavu converts land area between every unit used in Tamil Nadu – instantly, offline, in English and Tamil.\n\nCONVERT ALL 8 UNITS AT ONCE\n• Cent, Square feet, Square metre, Acre, Hectare, Ground (Manai), Kuzhi and Ma\n• Type one value and see it in every other unit\n• Tap any result to copy it; share all results on WhatsApp in one tap\n• Indian number format (1,07,639)\n\nPLOT AREA CALCULATOR\n• Rectangle: length × width in feet or metres\n• Irregular 4-sided plot: surveyor's average-of-opposite-sides method\n• Area shown in sq ft, cent, ground and acre\n\nYOUR DISTRICT'S KUZHI AND MA\n• Kuzhi and Ma differ from district to district\n• Default 1 Kuzhi = 144 sq ft and 1 Ma = 100 Kuzhi; change them to match your area\n\nUNIT GUIDE\n• What each unit equals in square feet, in English and Tamil\n• 1 Cent = 435.6 sq ft · 1 Ground = 2,400 sq ft · 1 Acre = 100 Cent = 43,560 sq ft · 1 Hectare = 2.47 Acre\n\nBUILT FOR EVERYONE\n• Large text and big buttons\n• Full Tamil (தமிழ்) and English\n• Works without internet, no login, nothing uploaded\n\nUseful for farmers, land buyers and sellers, real estate brokers, builders, surveyors and anyone reading a patta, chitta or sale deed.\n\nNote: For reference only. Check official records or a licensed surveyor before a land transaction. Not affiliated with any government department.",
+  "shots": [
+   "land-area-converter-cent-acre-1.webp",
+   "land-area-converter-cent-acre-2.webp",
+   "land-area-converter-cent-acre-3.webp"
+  ]
+ },
+ {
+  "id": "com.docureminder",
+  "slug": "vehicle-document-reminder",
+  "name": "Vehicle Doc Reminder: PUC, RC",
+  "short": "Never miss insurance, PUC, RC or licence renewals again.",
+  "cat": "Utilities",
+  "hot": "",
+  "playCategory": "PRODUCTIVITY",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Never pay a fine for an expired vehicle document again.\n\nVehicle Doc Reminder keeps the documents of every car, bike, truck, bus, auto or taxi in one place and reminds you before they expire: 30 days before, 7 days before and on the day.\n\nTRACK ALL VEHICLE DOCUMENTS\n• Vehicle insurance renewal\n• PUC (pollution under control) certificate\n• RC (registration certificate)\n• Fitness certificate (FC) for commercial vehicles\n• State / national permit\n• Road tax (quarterly, half-yearly or yearly)\n• Next service / maintenance date\n• Driving licence of you and your drivers\n\nMADE FOR OWNERS AND SMALL FLEETS\n• Add any number of vehicles by number plate (TN 38 AB 1234)\n• See at a glance which vehicle has an expired or expiring document\n• Filter documents by vehicle, search by vehicle number\n• Each reminder says which vehicle it is for\n• Ideal for truck owners, transporters, taxi and cab operators, school buses, driving schools and families with many vehicles\n\nSMART AND SIMPLE\n• Expiry date is suggested from the usual validity (PUC 6 months, insurance 1 year, road tax 3 months, permit 5 years)\n• Renew in one tap and keep a history of past renewals\n• Save a photo of each document to show when needed\n• Document numbers are stored encrypted on your phone\n• PIN / fingerprint lock\n• Works fully offline, no login needed\n• Google Drive backup and restore (Premium)\n• Senior mode with large text\n\nAlso keeps reminders for your passport, licences and other personal documents.\n\nThis app is not affiliated with any government body, RTO, Parivahan or insurance company. It does not fetch vehicle details online; you enter your own dates and get reminders.",
+  "shots": [
+   "vehicle-document-reminder-1.webp",
+   "vehicle-document-reminder-2.webp",
+   "vehicle-document-reminder-3.webp"
+  ]
+ },
+ {
+  "id": "com.axebelk.photokb",
+  "slug": "photo-size-reducer-kb",
+  "name": "Photo KB: Photo Size Reducer",
+  "short": "Resize photos to exact KB for govt & job application forms.",
+  "cat": "Utilities",
+  "hot": "",
+  "playCategory": "PHOTOGRAPHY",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Need your photo under 50 KB for an online form? Photo KB compresses any photo to the exact file size you need, in seconds, right on your phone.\n\nPick a photo, choose a target size (20 KB, 50 KB, 100 KB, 200 KB, 500 KB, 1 MB or any custom size) and Photo KB finds the best quality that still fits under the limit. No guessing, no trial and error, no upload errors.\n\n★ PERFECT FOR ONLINE FORMS & APPLICATIONS\n• Government job and exam forms: SSC, UPSC, IBPS, RRB, NEET, JEE, state PSC\n• Passport, Aadhaar, PAN, visa and scholarship applications\n• College admission, resume and job portal uploads\n• Photo and signature size limits like \"under 20 KB\" or \"50 KB max\"\n\n★ KEY FEATURES\n• Compress photo to exact KB or MB: set any target size\n• Smart quality: keeps your photo as sharp as possible under the limit\n• Crop & rotate: free crop or 1:1, 4:3, 3:4, 16:9, 9:16 ratios\n• Batch compress: reduce many photos at once\n• JPEG or WEBP output\n• Removes EXIF data (GPS location & camera info) for privacy\n• Save to gallery (Pictures/Photo KB) or share directly to WhatsApp, email and more\n• History of your recent compressions\n• Light, dark and system theme\n• English and Hindi (हिंदी)\n\n★ 100% PRIVATE & OFFLINE\nYour photos never leave your phone. All compression happens on your device: no upload, no account, no sign-up. Works without internet.\n\n★ SMALL, FAST & FREE\nPhoto KB is lightweight, fast and free to use, supported by small banner ads.\n\nHOW TO USE\n1. Tap \"Select photo\" and choose a photo\n2. Pick a target size, e.g. 50 KB\n3. (Optional) Crop or rotate\n4. Tap \"Compress photo\", then Save or Share\n\nPhoto KB: the simple photo size reducer, image compressor and photo resizer in KB for every form you fill.",
+  "shots": [
+   "photo-size-reducer-kb-1.webp",
+   "photo-size-reducer-kb-2.webp",
+   "photo-size-reducer-kb-3.webp"
+  ]
+ },
+ {
+  "id": "com.axebelk.fueltracker",
+  "slug": "mileage-calculator-fuel-log",
+  "name": "Mileage Calculator & Fuel Log",
+  "short": "Track fuel spend and real mileage of your bike or car.",
+  "cat": "Utilities",
+  "hot": "",
+  "playCategory": "AUTO_AND_VEHICLES",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Find the real mileage of your bike, scooter or car. Enter your odometer reading and fuel at every fill-up and the app works out your km/l, cost per km and monthly petrol spend.\n\nA simple fuel tracker and mileage log for Indian riders and drivers. It works offline and needs no account.\n\n⛽ MILEAGE CALCULATOR (FULL TANK METHOD)\n• Fill the tank, note the odometer, and the app calculates km/l on your next full tank\n• Partial fills are counted correctly\n• Average mileage, best mileage and current mileage\n• Distance travelled and total fuel used\n• Cost per km, so you know what every trip costs\n\n📒 FUEL LOG\n• Odometer, litres, amount paid and price per litre\n• Full tank or partial fill\n• Fuel station and notes\n• Edit or delete any entry\n\n💰 FUEL EXPENSE TRACKER\n• Daily, monthly and yearly petrol and diesel spend\n• Expenses for each vehicle\n• Add other vehicle expenses: service, repairs, insurance and more\n\n🏍️ ALL YOUR VEHICLES\n• Bike, scooter, car, auto rickshaw and truck\n• Petrol, diesel and CNG\n• Switch between vehicles in one tap\n\n🔔 SERVICE & DOCUMENT REMINDERS\n• Vehicle service and engine oil change\n• Insurance renewal and pollution certificate (PUC)\n• Tyre replacement and EMI\n• Monthly, yearly or custom repeat\n\n📊 REPORTS\n• Mileage trend and fuel expense charts\n• Monthly summaries and vehicle comparison\n• Export reports to CSV (opens in Excel)\n\n🔒 PRIVATE AND OFFLINE\n• Works without internet\n• No sign-up needed\n• Your data stays on your phone\n• Backup and restore with a file on your phone\n\nUseful for daily office commuters, delivery riders, taxi and auto drivers, and anyone who wants to know \"what mileage is my bike giving?\"\n\nApp language: English.",
+  "shots": [
+   "mileage-calculator-fuel-log-1.webp",
+   "mileage-calculator-fuel-log-2.webp",
+   "mileage-calculator-fuel-log-3.webp"
+  ]
+ },
+ {
+  "id": "com.axebelk.waterreminder",
+  "slug": "water-reminder-drink-tracker",
+  "name": "Water Reminder: Drink Tracker",
+  "short": "Smart hydration reminders and daily water intake tracking.",
+  "cat": "Lifestyle",
+  "hot": "",
+  "playCategory": "HEALTH_AND_FITNESS",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Water Reminder: Drink Tracker reminds you to drink water and tracks your daily water intake, so staying hydrated becomes a habit. No account, no internet, no clutter.\n\nDRINK WATER REMINDERS\n• Hourly water reminders, or any interval you choose\n• Set your wake-up and sleep time, so reminders only come when you're awake\n• Gentle notifications that help you hit your daily water goal\n\nWATER INTAKE TRACKER\n• Log 100, 200, 300, 500 ml or a custom amount in one tap\n• See today's hydration progress in a clear water ring\n• 7-day and 30-day charts, streaks, smart insights and a calendar history of your water log\n\nHOME-SCREEN WIDGET\n• Add water straight from your home screen, without opening the app\n• See your progress at a glance — compact and large widget sizes\n\nPRIVATE & OFFLINE\n• Works fully offline — your water diary stays on your phone\n• No login or cloud account required\n• Back up your records and restore them any time\n\nAVAILABLE IN YOUR LANGUAGE\nEnglish, தமிழ், हिन्दी, Português, Français — matches your device language automatically.\n\nWhether you're busy at work, studying, working out, losing weight or just want to drink more water, this simple water tracker and drink reminder keeps your hydration on track every day.\n\nStay hydrated — download Water Reminder: Drink Tracker.",
+  "shots": [
+   "water-reminder-drink-tracker-1.webp",
+   "water-reminder-drink-tracker-2.webp",
+   "water-reminder-drink-tracker-3.webp"
+  ]
+ },
+ {
+  "id": "com.axebelk.maligailist",
+  "slug": "maligai-list-grocery",
+  "name": "Maligai List: Grocery & Share",
+  "short": "Make grocery lists and share them with family or the shop.",
+  "cat": "Lifestyle",
+  "hot": "",
+  "playCategory": "SHOPPING",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Make your monthly grocery (maligai / kirana) list in seconds and share it with your family as a link.\n\nWhoever gets the link opens it in the browser and ticks the items as they buy. No app, no sign-up, no login needed on their phone. You see every tick on your phone straight away.\n\nWHY PEOPLE USE IT\n• Ready list of 90+ common items: rice, dal, oil, spices, vegetables, milk, soap and more. Tap to add, with the usual quantity already filled in.\n• Tamil, Hindi and English. Type in English letters (\"arisi\", \"paruppu\", \"atta\") and the right item appears.\n• Share by WhatsApp or any app. The other person can tick items and add what you forgot.\n• Bought items move to the bottom, so you always see what is left.\n• Reminder: this evening, tomorrow morning, the 1st of next month, or any date and time.\n• Use again: untick everything and reuse the same list next month.\n• Works without internet. Only sharing needs a connection.\n\nSIMPLE AND PRIVATE\n• No account, no phone number, no password.\n• Lists stay on your phone. A list goes online only when you share it, and only people who have the link can open it.\n• Stop sharing any time and the link stops working.\n\nGood for the monthly provision list, the weekly vegetable list, a festival or function shopping list, or a quick list for the person going to the shop.",
+  "shots": [
+   "maligai-list-grocery-1.webp",
+   "maligai-list-grocery-2.webp",
+   "maligai-list-grocery-3.webp"
+  ]
+ },
+ {
+  "id": "com.axebelk.taskplanner",
+  "slug": "day-planner-to-do-list",
+  "name": "Day Planner - Daily To Do List",
+  "short": "Plan your day with simple tasks, reminders and checklists.",
+  "cat": "Lifestyle",
+  "hot": "",
+  "playCategory": "PRODUCTIVITY",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Day Planner is your all-in-one daily planner, to-do list, and task manager — built to help you organize your day, track tasks, and stay focused without the clutter of complicated apps.\n\nWhether you're planning work projects or personal errands, Day Planner keeps your to-do list simple, your schedule clear, and your reminders on time.\n\nKEY FEATURES\n\nToday View — See your whole day at a glance with a live progress card that tracks how many tasks you've completed.\n\nSmart To-Do Lists — Add, organize, and check off tasks in seconds. Tag every task Work or Personal, so your day stays organized.\n\nReminders That Work — Get notified before tasks are due, with custom notification tones and precise, on-time alerts.\n\nInsights & Progress Tracking — See your completion trends over time and build momentum with real data about your productivity.\n\nCalendar View — Plan ahead and see your tasks laid out day by day, so nothing slips through the cracks.\n\nClean, Distraction-Free Design — A fast, focused interface built for people who want to plan their day, not fight their planner app.\n\nSYNC ACROSS DEVICES (Premium)\nSign in with Google to back up your tasks and access your to-do list and schedule from any device. Never lose a task again.\n\nPRIVACY FIRST\nDay Planner stores your data locally on your device by default. Cloud sync is optional and only activates when you choose to sign in. We don't show ads, and we don't sell your data.\n\nWHO IS DAY PLANNER FOR?\n- Professionals managing a busy work schedule\n- Students tracking assignments and deadlines\n- Anyone who wants a simple daily planner and to-do list app without the bloat\n\nDownload Day Planner today and turn your to-do list into a day well planned.",
+  "shots": [
+   "day-planner-to-do-list-1.webp",
+   "day-planner-to-do-list-2.webp",
+   "day-planner-to-do-list-3.webp"
+  ]
+ },
+ {
+  "id": "com.axebelk.thinamorusol",
+  "slug": "thinam-oru-sol-tamil-puzzle",
+  "name": "Thinam Oru Sol: Tamil Puzzle",
+  "short": "A fresh Tamil word puzzle every day — fun for all ages.",
+  "cat": "Games",
+  "hot": "",
+  "playCategory": "GAME_WORD",
+  "rating": null,
+  "ratingCount": null,
+  "description": "Thinam Oru Sol (தினம் ஒரு சொல்) is a daily Tamil word puzzle. Everyone gets the same hidden Tamil word each day. Guess it in 6 tries, then share your result with family and friends on WhatsApp.\n\nHOW TO PLAY\n• Each box is one Tamil letter. அ, க், கா and கி each count as one letter\n• Tap a consonant (க) and pick its form: க், க, கா, கி, கீ … கௌ\n• Green: right letter in the right place\n• Gold: the letter is in the word, but in another place\n• Blue: right consonant in this place, wrong vowel (கா instead of கி). A hint made for Tamil\n• Grey: the letter is not in the word\n• Consonant keys turn gold when that consonant is somewhere in the word\n\nDAILY WORD\n• A new 4-letter word every day at midnight India time\n• See the meaning of the word after you play\n• Keep your winning streak going and see your stats\n• Share your coloured grid without giving away the answer\n\nPRACTICE MODE\n• Unlimited words, any time\n• Choose 3, 4 or 5 letter words\n• Hundreds of everyday Tamil words: food, family, nature, animals, festivals, home and more\n\nMADE FOR TAMIL\n• Easy Tamil keyboard built into the game. No need to switch your phone keyboard\n• Menus in Tamil or English\n• Works offline. No login, no sign-up\n\nGreat for students learning Tamil, for parents and grandparents, and for anyone who loves word games like crosswords and word puzzles. Play a few minutes a day and grow your Tamil vocabulary.\n\nThe app is free and shows ads.",
+  "shots": [
+   "thinam-oru-sol-tamil-puzzle-1.webp",
+   "thinam-oru-sol-tamil-puzzle-2.webp",
+   "thinam-oru-sol-tamil-puzzle-3.webp"
+  ]
+ },
+ {
+  "id": "com.tmsoffice.app",
+  "slug": "loaddesk-transport-booking",
+  "name": "LoadDesk: Transport Booking",
+  "short": "Bookings, trips and billing for transport & logistics offices.",
+  "cat": "Business",
+  "hot": "",
+  "playCategory": "BUSINESS",
+  "rating": null,
+  "ratingCount": null,
+  "description": "LoadDesk is a complete booking and fleet management app built for lorry booking offices, transport operators and freight agents. Run your entire transport business from your phone — even without an internet connection.\n\nBOOKINGS & CONSIGNMENTS\n• Create and track bookings (trips) in seconds\n• Support for full-load (Normal) and part-load (Parcel) bookings with multiple consignments per trip\n• Attach proof-of-delivery photos when a load is delivered\n• Reorder multi-stop parcel deliveries with a simple drag and drop\n• Auto-generated LR numbers and booking status tracking (Booked, Loading, In Transit, Delivered, Completed)\n\nCUSTOMERS\n• Manage consignor and consignee contacts in one place\n• Track credit limits and outstanding balances per customer\n• One-tap call and WhatsApp to reach customers directly\n\nVEHICLES & DOCUMENT RENEWALS\n• Manage your entire lorry fleet\n• Get reminders before RC, FC, Insurance, PUC and Permit documents expire\n• Track driver licence expiry alongside your vehicle documents\n\nDRIVERS\n• Maintain a driver directory with contact and licence details\n• Assign drivers to bookings and track active/inactive status\n\nPAYMENTS, EXPENSES & PROFIT\n• Record freight payments and advances against every booking\n• Track trip expenses such as fuel, tolls and loading charges\n• See outstanding balances and trip profit at a glance\n• Customer ledger view for complete payment history\n\nENQUIRIES\n• Capture and follow up on new business leads before they turn into bookings\n\nWORKS OFFLINE, SYNCS WHEN YOU'RE READY\nLoadDesk is offline-first — add a booking, record a payment or update a vehicle even with no signal. Upgrade to Pro or Business to sync and back up your data across every device your team uses, with multi-branch support for growing fleets.\n\nSTAY ON TOP OF RENEWALS\nAn optional WhatsApp reminders add-on can automatically message your customers and drivers before a document expires, so nothing slips through the cracks.\n\nWhether you run a single lorry or manage a fleet across multiple branches, LoadDesk keeps your bookings, customers, vehicles, drivers and payments organized in one simple app.",
+  "shots": [
+   "loaddesk-transport-booking-1.webp",
+   "loaddesk-transport-booking-2.webp",
+   "loaddesk-transport-booking-3.webp"
+  ]
+ },
+ {
+  "id": "com.driveoffice.app",
+  "slug": "driving-school-crm",
+  "name": "Driving School CRM Pro",
+  "short": "Students, classes, fees & LLR tracking for driving schools.",
+  "cat": "Business",
+  "hot": "",
+  "playCategory": "BUSINESS",
+  "rating": null,
+  "ratingCount": null,
+  "description": "🚗 Driving School CRM\n\nManage your entire driving school business from a single mobile app.\n\nDriving School CRM helps driving school owners track customers, vehicles, renewals, LLR, driving licenses, payments, follow-ups and business performance.\n\nDesigned specifically for Indian driving schools.\n\n👨‍🎓 Customer Management\n\nStore and manage customer information in one place.\n\n✔ Customer Profiles\n\n✔ Contact Information\n\n✔ Address Details\n\n✔ Driving License Details\n\n✔ LLR Tracking\n\n✔ Follow-Up History\n\n🚘 Vehicle Management\n\nKeep track of all training vehicles.\n\n✔ Vehicle Register\n\n✔ RC Details\n\n✔ Insurance Information\n\n✔ Fitness Certificate Tracking\n\n✔ Permit Details\n\n✔ Vehicle Documents\n\n🔔 Renewal Alerts & Reminders\n\nNever miss important expiry dates.\n\nTrack:\n\n✔ Insurance Renewal\n\n✔ RC Renewal\n\n✔ Fitness Certificate Expiry\n\n✔ Permit Expiry\n\n✔ Driving License Expiry\n\n✔ LLR Expiry\n\nGet alerts before expiry and stay compliant.\n\n📄 License & LLR Tracking\n\nManage learner and driving license records.\n\n✔ LLR Number\n\n✔ Issue Date\n\n✔ Expiry Date\n\n✔ License Number\n\n✔ Renewal Tracking\n\n✔ Status Monitoring\n\n📈 Lead Management\n\nConvert enquiries into customers.\n\n✔ New Leads\n\n✔ Follow-Up Tracking\n\n✔ Lead Status\n\n✔ Customer Conversion\n\n✔ Daily Follow-Ups\n\n💰 Payment & Revenue Tracking\n\nTrack business performance easily.\n\n✔ Customer Payments\n\n✔ Pending Fees\n\n✔ Revenue Overview\n\n✔ Monthly Reports\n\n✔ Collection Tracking\n\n📊 Business Reports\n\nGenerate useful reports.\n\n✔ Customer Reports\n\n✔ Vehicle Reports\n\n✔ Renewal Reports\n\n✔ Revenue Reports\n\n✔ Lead Reports\n\n☁️ Premium Features\n\nUpgrade to Pro for:\n\n✔ Cloud Sync\n\n✔ Multi Device Access\n\n✔ Team Accounts\n\n✔ Cloud Backup\n\n✔ Advanced Reports\n\n✔ Priority Support\n\n📱 Offline First\n\nWorks even without internet.\n\n✔ Offline Data Storage\n\n✔ Fast Performance\n\n✔ Automatic Sync\n\n✔ Reliable Operation",
+  "shots": [
+   "driving-school-crm-1.webp",
+   "driving-school-crm-2.webp",
+   "driving-school-crm-3.webp"
+  ]
+ }
+]

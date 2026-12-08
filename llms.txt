@@ -1,0 +1,39 @@
+# Axebelk Technologies
+
+> Mobile apps, GST billing ERP, gym management and matrimony platforms, and custom mobile app development — made in Kangayam, Tamil Nadu, India. 14 free Android apps on Google Play.
+
+Contact: axebelk@gmail.com · Phone / WhatsApp: +91-8300930050 · Website: https://apps.axebelk.com/
+
+## Products & services
+- [InfiniERP](https://apps.axebelk.com/#erp): cloud GST invoicing, inventory, purchases and reports (CGST/SGST/IGST) for Indian SMEs.
+- [GymPro](https://apps.axebelk.com/#gym): gym management dashboard plus a branded member mobile app.
+- [Tamil Matrimony Platform](https://apps.axebelk.com/#matrimony): ready-made matrimony website and app for marriage bureaus and community associations.
+- [Custom mobile app development](https://apps.axebelk.com/#services): Android and iOS apps, business software and SaaS, published on Google Play.
+
+## Android apps
+- [Milk Tracker: Dudh Hisab Diary](https://apps.axebelk.com/apps/milk-tracker/): Daily milk delivery & payment diary for dairy customers and vendors.
+- [Milk Calculator: Fat SNF Rate](https://apps.axebelk.com/apps/milk-calculator-fat-snf/): Instant milk price by Fat & SNF for collection centres and farmers.
+- [Chit Fund Calculator & Tracker](https://apps.axebelk.com/apps/chit-fund-calculator/): Calculate dividends and track every chit, auction and payment.
+- [Gold Rate Calculator: Pavan](https://apps.axebelk.com/apps/gold-rate-calculator-pavan/): Gold price by pavan/gram with making charges, wastage & GST.
+- [Land Area Converter: Cent Acre](https://apps.axebelk.com/apps/land-area-converter-cent-acre/): Convert cent, acre, ground, sq.ft & hectare in one tap.
+- [Vehicle Doc Reminder: PUC, RC](https://apps.axebelk.com/apps/vehicle-document-reminder/): Never miss insurance, PUC, RC or licence renewals again.
+- [Photo KB: Photo Size Reducer](https://apps.axebelk.com/apps/photo-size-reducer-kb/): Resize photos to exact KB for govt & job application forms.
+- [Mileage Calculator & Fuel Log](https://apps.axebelk.com/apps/mileage-calculator-fuel-log/): Track fuel spend and real mileage of your bike or car.
+- [Water Reminder: Drink Tracker](https://apps.axebelk.com/apps/water-reminder-drink-tracker/): Smart hydration reminders and daily water intake tracking.
+- [Maligai List: Grocery & Share](https://apps.axebelk.com/apps/maligai-list-grocery/): Make grocery lists and share them with family or the shop.
+- [Day Planner - Daily To Do List](https://apps.axebelk.com/apps/day-planner-to-do-list/): Plan your day with simple tasks, reminders and checklists.
+- [Thinam Oru Sol: Tamil Puzzle](https://apps.axebelk.com/apps/thinam-oru-sol-tamil-puzzle/): A fresh Tamil word puzzle every day — fun for all ages.
+- [LoadDesk: Transport Booking](https://apps.axebelk.com/apps/loaddesk-transport-booking/): Bookings, trips and billing for transport & logistics offices.
+- [Driving School CRM Pro](https://apps.axebelk.com/apps/driving-school-crm/): Students, classes, fees & LLR tracking for driving schools.
+
+## FAQ
+- How much does a custom mobile app cost? It depends on features and platforms. Simple utility apps cost far less than full business platforms. Share your idea and we'll send a clear, fixed quote — the first consultation is free.
+- How long does it take to build an app? A focused MVP typically takes a few weeks. Larger platforms with admin panels and payments take longer. You'll see working builds on your phone every week.
+- Can I get InfiniERP, GymPro or the matrimony platform under my own brand? Yes. All three platforms support your own branding, and we can publish a branded mobile app for your business.
+- Is InfiniERP GST compliant? Yes — InfiniERP automatically calculates CGST, SGST and IGST based on place of supply, and produces GST-ready invoices and reports.
+- Do you publish the app to the Play Store for me? Yes. We handle the store listing, screenshots, privacy policy, policy compliance and publishing — under your developer account or ours.
+- Do you provide support after launch? Yes. We offer maintenance plans covering hosting, bug fixes, OS updates and new features.
+
+## Other
+- [All apps](https://apps.axebelk.com/apps/)
+- [Privacy policy](https://apps.axebelk.com/privacy/)
