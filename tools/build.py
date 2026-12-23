@@ -163,14 +163,18 @@ for q, a in re.findall(r"<details[^>]*><summary>(.*?)</summary><p>(.*?)</p></det
                 "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r"<[^>]+>", "", a)).strip()}})
 ORG = {"@id": f"{SITE}/#org"}
 graph = [
-    {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Axebelk Technologies", "url": f"{SITE}/",
+    {"@type": ["Organization", "ProfessionalService"], "@id": f"{SITE}/#org", "name": "Axebelk Technologies", "url": f"{SITE}/",
      "logo": f"{SITE}/assets/logo.png", "image": f"{SITE}/assets/og-image.png",
      "email": "axebelk@gmail.com", "telephone": "+91-8300930050",
      "address": {"@type": "PostalAddress", "addressLocality": "Kangayam", "addressRegion": "Tamil Nadu", "addressCountry": "IN"},
-     "areaServed": {"@type": "Country", "name": "India"},
+     "areaServed": [{"@type": "Country", "name": "India"}, {"@type": "State", "name": "Tamil Nadu"}],
      "contactPoint": {"@type": "ContactPoint", "telephone": "+91-8300930050", "contactType": "sales", "availableLanguage": ["English", "Tamil"]},
-     "sameAs": ["https://axebelk.com", "https://www.facebook.com/axebelktech", "https://play.google.com/store/apps/developer?id=Axebelk+Apps"]},
+     "sameAs": ["https://axebelk.com", "https://www.facebook.com/axebelktech", "https://drivingschoolcrm.site", "https://play.google.com/store/apps/developer?id=Axebelk+Apps"]},
     {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": "Axebelk Apps", "inLanguage": "en-IN", "publisher": ORG},
+    {"@type": "SoftwareApplication", "@id": f"{SITE}/#drivingschoolcrm", "name": "Driving School CRM", "alternateName": "DrivingSchoolCRM", "applicationCategory": "BusinessApplication",
+     "operatingSystem": "Android, Web", "description": "Android app and web app for Indian driving schools and RTO agents: students, LLR and licence dates, RC, FC, insurance, PUC and permit renewals, fees, leads and WhatsApp reminders.",
+     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "description": "Free plan; paid Pro and Business plans"},
+     "provider": ORG, "url": "https://drivingschoolcrm.site/", "sameAs": ["https://drivingschoolcrm.site/", "https://play.google.com/store/apps/details?id=com.driveoffice.app"]},
     {"@type": "SoftwareApplication", "@id": f"{SITE}/#infinierp", "name": "InfiniERP", "applicationCategory": "BusinessApplication",
      "operatingSystem": "Web", "description": "GST billing, inventory, purchases and reports for Indian businesses.", "provider": ORG, "url": f"{SITE}/#erp"},
     {"@type": "SoftwareApplication", "@id": f"{SITE}/#gympro", "name": "GymPro", "applicationCategory": "BusinessApplication",
@@ -221,7 +225,7 @@ for a in APPS:
     <div><h1>{esc(a['name'])}</h1><p>{esc(a['short'])}</p>
       <div class="tags"><span class="tag-pill">{esc(a['cat'])}</span><span class="tag-pill">Android</span><span class="tag-pill">Free to download</span>{('<span class="tag-pill">🔥 ' + esc(a['hot']) + '</span>') if a['hot'] else ''}</div></div>
   </div>
-  <div class="cta-row"><a class="btn btn-primary" href="{play(a['id'])}" target="_blank" rel="noopener">Get it on Google Play →</a><a class="btn btn-ghost" href="/apps/">All Axebelk apps</a></div>
+  <div class="cta-row"><a class="btn btn-primary" href="{play(a['id'])}" target="_blank" rel="noopener">Get it on Google Play →</a>{('<a class="btn btn-ghost" href="https://drivingschoolcrm.site/">Official website &amp; web app</a>' if a['id']=='com.driveoffice.app' else '')}<a class="btn btn-ghost" href="/apps/">All Axebelk apps</a></div>
   {('<div class="shots" aria-label="App screenshots">' + shots + '</div>') if shots else ''}
   <div class="prose"><h2>About {esc(a['name'].split(':')[0].split(' - ')[0])}</h2>
 {render_desc(a['description'])}
@@ -307,6 +311,7 @@ llms = f"""# Axebelk Technologies
 Contact: axebelk@gmail.com · Phone / WhatsApp: +91-8300930050 · Website: {SITE}/
 
 ## Products & services
+- [Driving School CRM](https://drivingschoolcrm.site/): Android app and web app for driving schools and RTO agents: students, LLR and licence dates, RC/FC/insurance/PUC/permit renewals, fees, leads and automatic WhatsApp reminders. Free plan.
 - [InfiniERP]({SITE}/#erp): cloud GST invoicing, inventory, purchases and reports (CGST/SGST/IGST) for Indian SMEs.
 - [GymPro]({SITE}/#gym): gym management dashboard plus a branded member mobile app.
 - [Tamil Matrimony Platform]({SITE}/#matrimony): ready-made matrimony website and app for marriage bureaus and community associations.
