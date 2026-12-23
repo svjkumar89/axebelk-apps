@@ -1,0 +1,14 @@
+# Old WordPress URLs on axebelk.com -> matching sections of the new site (301)
+/home/                          /                       301
+/about-axebelk/                 /                       301
+/services/                      /#services              301
+/android-mobile-apps/           /apps/                  301
+/business-website-ui/           /#services              301
+/seo-promo/                     /#services              301
+/bulk-email-sms-services/       /#services              301
+/hosting-domains/               /#services              301
+/technical-supports/            /#contact               301
+/portfolio/                     /apps/                  301
+/contact/                       /#contact               301
+/career/                        /#contact               301
+/blog/                          /                       301
