@@ -293,6 +293,14 @@ body,nav,.stats-grid,.product,.app,.svc,details,.mini,.filters button{transition
 [data-theme=light] .mbar{background:rgba(255,255,255,.95)}
 [data-theme=light] #apps{background:linear-gradient(180deg,transparent,#eef0fa 20%,#eef0fa 80%,transparent)!important}
 [data-theme=light] .toast{background:#0f172a;color:#fff}
+/* --- design polish (2026-12) --- */
+.product h3{line-height:1.15;letter-spacing:-.02em}
+.fb2{bottom:-18px;right:-6px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:8px}
+a.btn:focus-visible,button:focus-visible{outline-offset:4px}
+.nav-links a{transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+@media(prefers-reduced-motion:reduce){.float-badge{animation:none!important}}
 
 .page{padding:44px 0 80px}
 .crumbs{font-size:13.5px;color:var(--muted);margin-bottom:22px}.crumbs a{color:inherit;text-decoration:underline}

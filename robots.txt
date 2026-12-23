@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://apps.axebelk.com/sitemap.xml
+Sitemap: https://axebelk.com/sitemap.xml

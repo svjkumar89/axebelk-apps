@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site generator for apps.axebelk.com  (run:  python3 tools/build.py)
+"""Static site generator for axebelk.com  (run:  python3 tools/build.py)
 
 index.html is the hand-edited source. This script regenerates, idempotently:
   * the static app grid + filters inside index.html   (<!--APPS:START--> ... <!--APPS:END-->)
@@ -10,7 +10,7 @@ index.html is the hand-edited source. This script regenerates, idempotently:
 import json, re, html, os, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://apps.axebelk.com"
+SITE = "https://axebelk.com"
 PHONE_E164 = "+918300930050"
 TODAY = datetime.date.today().isoformat()
 esc = lambda s: html.escape(s or "", quote=True)
@@ -261,13 +261,13 @@ write("apps/index.html", hub)
 
 # ---------------------------------------------------------------- 5) privacy policy
 priv = head("Privacy Policy | Axebelk Technologies",
-            "How Axebelk Technologies collects, uses and protects your information on apps.axebelk.com, including enquiry forms, WhatsApp and the optional Meta Pixel.",
+            "How Axebelk Technologies collects, uses and protects your information on axebelk.com, including enquiry forms, WhatsApp and the optional Meta Pixel.",
             "/privacy/") + f"""{nav_html}
 <main class="page"><div class="wrap legal prose">
   <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> › Privacy policy</div>
   <h1 style="font-size:clamp(30px,5vw,44px)">Privacy Policy</h1>
   <p><em>Last updated: {TODAY}</em></p>
-  <p>This policy explains how <b>Axebelk Technologies</b> (Kangayam, Tamil Nadu, India — "we", "us") handles information on <b>apps.axebelk.com</b>. We keep it deliberately short and plain.</p>
+  <p>This policy explains how <b>Axebelk Technologies</b> (Kangayam, Tamil Nadu, India — "we", "us") handles information on <b>axebelk.com</b>. We keep it deliberately short and plain.</p>
   <h2>1. What we collect</h2>
   <div class="tbl"><table><tr><th>When</th><th>What</th><th>Why</th></tr>
   <tr><td>You send an enquiry through our form</td><td>Name, phone / WhatsApp number, optional email, the product you are interested in, and your message</td><td>To reply to you and send a quote or demo. Legal basis: your consent / request.</td></tr>
