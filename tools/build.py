@@ -299,8 +299,38 @@ priv = head("Privacy Policy | Axebelk Technologies",
 """ + TAIL
 write("privacy/index.html", priv)
 
+# ---------------------------------------------------------------- 5b) legacy WordPress privacy pages
+# Google Play data-safety forms for older apps still point at these exact URLs
+# (https://axebelk.com/privacy-policy-for-<app>/), so keep them live at the same paths.
+LEGACY = json.load(open(os.path.join(ROOT, "legacy/wp_privacy_pages.json"), encoding="utf8"))
+def clean_wp(h):
+    h = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", h, flags=re.S | re.I)
+    h = re.sub(r"\s(style|class|id|data-[a-z-]+)=\"[^\"]*\"", "", h, flags=re.I)
+    h = re.sub(r"\[/?[a-z_]+[^\]]*\]", "", h)          # leftover shortcodes
+    h = re.sub(r"<p>\s*(&nbsp;|\s)*</p>", "", h)         # empty paragraphs
+    return h.strip()
+LEGACY_URLS = []
+for pg in LEGACY:
+    slug = pg["slug"]
+    body = clean_wp(pg["content"])
+    text = html.unescape(re.sub(r"<[^>]+>", " ", body)); text = re.sub(r"\s+", " ", text).strip()
+    desc = (text[:150].rsplit(" ", 1)[0] + "…") if len(text) > 150 else text
+    ttl = pg["title"] if "Privacy" in pg["title"] else "Privacy Policy"
+    page = head(f"{ttl} | Axebelk", desc or "Privacy policy for an Axebelk app.", f"/{slug}/") + f"""{nav_html}
+<main class="page"><div class="wrap legal prose">
+  <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> › Privacy policy</div>
+  <h1 style="font-size:clamp(28px,4.5vw,40px)">{esc(pg['title'])}</h1>
+  {body}
+  <p style="margin-top:28px"><em>Publisher: Axebelk Technologies, Kangayam, Tamil Nadu, India. Contact: <a href="mailto:axebelk@gmail.com">axebelk@gmail.com</a>. To request deletion of your data or account, email us from the address you used in the app.</em></p>
+</div></main>
+{footer_html}
+{mbar_html}
+""" + TAIL
+    write(f"{slug}/index.html", page)
+    LEGACY_URLS.append((f"/{slug}/", "0.3"))
+
 # ---------------------------------------------------------------- 6) sitemap / robots / llms
-urls = [("/", "1.0"), ("/apps/", "0.9")] + [(f"/apps/{a['slug']}/", "0.8") for a in APPS] + [("/privacy/", "0.3")]
+urls = [("/", "1.0"), ("/apps/", "0.9")] + [(f"/apps/{a['slug']}/", "0.8") for a in APPS] + [("/privacy/", "0.3")] + LEGACY_URLS
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n" for u, p in urls) + "</urlset>\n")
 write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
